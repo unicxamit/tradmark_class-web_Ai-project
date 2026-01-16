@@ -166,6 +166,15 @@
 	--color-camping-primary: #00b97d;
 	--color-camping-secondary: #00db93;
 }
+.section-title {
+  display: flex;
+  font-size: 2.5rem;
+  font-weight: 800;
+  justify-content: center;
+  margin-bottom: 4rem;
+  color: #5a5a5a;
+  letter-spacing: 2px;
+}
 
 .inside-page__btn {
 	background-color: transparent;
@@ -217,7 +226,7 @@
 
 .inside-page__btn--city::before {
 	/* background-color: #fa7f67; */
-	background-color: #6b6666;
+	background-color: #7d9ae9;
 	
 }
 
@@ -256,23 +265,23 @@
 .inside-page__btn:hover::before {
 	transform: scaleY(1);
 }
-
 .main {
-	background: linear-gradient(to bottom right, #f7f6f4, #f8f7f6);
+	/* background: linear-gradient(to bottom , #dce2ec, #f1f1f1); */
+/* background: linear-gradient(135deg, #0A0F28, #000814); */
+background: linear-gradient(180deg, #f8f5f5, #d1d1d1,#f8faff);
+/* background-color: #b6c8e6; */
 	/* background-color: #f6f8f9; */
 	padding: 2rem 0 2rem 5rem;
 	/* box-sizing: border-box;  */
 	/* position: relative; */
-	min-height: 470vh;
+	min-height: 440vh;
 	/* border:1px solid red; */
-
 }
-
 .card-area {
 	display: grid;
 	grid-template-columns: repeat(4, minmax(0, 1fr));
 	column-gap: 2rem;
-	row-gap: 12rem;
+	row-gap: 14rem;
 	padding: 2rem 0;
 }
 
@@ -283,12 +292,13 @@
 
 .card {
   background-color: rgba(0, 0, 0, 0.05);
+  /* box-shadow: 0 20px ,10px, 20px, rgpa(0,0,0,0.05); */
   width: 11rem;
   height: 11rem;
   position: relative;
   transition: all 1.5s ease;
 
-  /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 .flip-card {
@@ -392,7 +402,7 @@
 
 .card:hover {
   width: 22rem;
-  /* box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4); */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
   transform: translateY(-5px);
 }
 
@@ -448,7 +458,7 @@
 	
 	padding: 2rem 0 2rem 10rem;
 	
-	min-height: 490vh;
+	min-height: 620vh;
 
 
 }
@@ -462,6 +472,7 @@
 
 	.main {
 		padding: 2rem 0 2rem 10rem;
+		min-height: 520vh;
 	}
 
 }

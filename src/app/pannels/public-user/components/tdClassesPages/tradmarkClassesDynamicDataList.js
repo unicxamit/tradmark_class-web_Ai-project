@@ -327,6 +327,7 @@ const classesData = [
     id: 1,
     class: 1,
     heroTitle: "Protecting Brand Chemicals & Industrial Goods",
+    category: "Goods",
     title: "Class 1",
     understanding:
       "Trademark Class 1 is a crucial category within the Nice Classification system, designated for a wide range of chemical products used in industry, science, and agriculture. This class specifically covers chemicals that are raw materials or components for other products, rather than finished goods themselves. It includes industrial chemicals, reagents, adhesives, adhesives for industrial purposes, and chemical additives for manufacturing,Businesses operating in pharmaceuticals, biotechnology, cosmetics, cleaning products, agriculture, and chemical manufacturing often fall under this class. Trademark Class 1 also encompasses chemical preparations for scientific research, laboratory use, and photographic chemicals. It does not cover ready-to-use consumer products like medicines or cosmetics but rather the underlying chemical substances used to produce them,Properly classifying your goods under Class 1 is essential for legal protection of chemical innovations and to prevent conflicts with trademarks in other classes. This ensures that companies involved in the production, sale, or distribution of raw chemicals, industrial reagents, and laboratory materials can safeguard their brand identity in the marketplace. Moreover .",
@@ -784,6 +785,7 @@ const classesData = [
   {
     id: 2,
     class: 2,
+      category: "Goods",
     title: "Class 2",
     heroTitle: "Protecting Brand with Paints, Varnishes, & Coatings",
     img1: understadingclass02,
@@ -1220,6 +1222,7 @@ const classesData = [
   {
     id: 3,
     class: 3,
+      category: "Goods",
     title: "Class 3",
     heroTitle: "Protecting Brand in Cosmetics, Cleaning & Toiletries",
 
@@ -1562,36 +1565,7 @@ const classesData = [
         subheading:
           "Businesses offering products for hair treatment and styling, including shampoos, conditioners.",
       },
-      // {
-      //   id: 5,
-      //   icon: (
-      //     <LuFlaskConical // Oral Hygiene Product (Represents a non-medicated solution/product)
-      //       style={{
-      //         width: "15%",
-      //         height: "20%",
-      //         color: "#1967D2",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Oral Hygiene Product",
-      //   subheading:
-      //     "Companies producing non-medicated preparations for cleaning the mouth and teeth, including toothpaste, tooth powder, and non-medicated mouthwashes.",
-      // },
-      // {
-      //   id: 6,
-      //   icon: (
-      //     <LuSparkles // Personal Care & Hygiene (Represents cleanliness/sparkle)
-      //       style={{
-      //         width: "15%",
-      //         height: "20%",
-      //         color: "#1967D2",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Personal Care & Hygiene",
-      //   subheading:
-      //     "Businesses offering a wide range of personal hygiene items, including non-medicated soaps, bath gels.",
-      // },
+     
     ],
 
     faqsTitle:
@@ -1644,6 +1618,7 @@ const classesData = [
   {
     id: 4,
     class: 4,
+      category: "Goods",
     title: "Class 4",
     heroTitle: "Protecting  Brand  Fuels, Lubricants, & Industrial Oils",
     img1: understadingclass04,
@@ -1995,37 +1970,7 @@ const classesData = [
         subheading:
           "Suppliers of solid fuels such as coal, charcoal, briquettes, other combustible materials for industrial furnaces.",
       },
-      // {
-      //   id: 5,
-      //   icon: (
-      //     <LuFlaskConical // Specialty Oil & Wax Providers
-      //       style={{
-      //         width: "20%",
-      //         height: "15%",
-      //         color: "#1967D2",
-      //         // marginTop: "0.5rem",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Specialty Oil & Wax Providers",
-      //   subheading:
-      //     "Businesses that provide specialized products like cutting oils, textile oils, or paraffin wax for use in various manufacturing processes.",
-      // },
-      // {
-      //   id: 6,
-      //   icon: (
-      //     <LuCar // Automotive Supply Companies
-      //       style={{
-      //         width: "15%",
-      //         height: "20%",
-      //         color: "#1967D2",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Automotive Supply Companies",
-      //   subheading:
-      //     "Companies providing a range of products for vehicle maintenance, including engine oils, transmission fluids, and other automotive lubricants.",
-      // },
+    
     ],
 
     faqsTitle:
@@ -2079,6 +2024,7 @@ const classesData = [
   {
     id: 5,
     class: 5,
+      category: "Goods",
     title: "Class 5",
     heroTitle: "Protecting   Health, Medical, Pharmaceutical Brand",
 
@@ -2369,35 +2315,7 @@ const classesData = [
         heading: "Veterinary Firms",
         subheading: "Animal health medicine and pet care product makers.",
       },
-      // {
-      //   id: 5,
-      //   icon: (
-      //     <LuSprayCan // Sanitary Product Makers (Represents disinfectants/aerosols)
-      //       style={{
-      //         width: "15%",
-      //         height: "20%",
-      //         color: "#1967D2",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Sanitary Product Makers",
-      //   subheading:
-      //     "Producers of disinfectants, antiseptics, and hygiene items.",
-      // },
-      // {
-      //   id: 6,
-      //   icon: (
-      //     <LuLeaf // Ayurvedic & Herbal
-      //       style={{
-      //         width: "15%",
-      //         height: "20%",
-      //         color: "#1967D2",
-      //       }}
-      //     />
-      //   ),
-      //   heading: "Ayurvedic & Herbal",
-      //   subheading: "Brands offering herbal and natural health products.",
-      // },
+    
     ],
 
     faqsTitle:
@@ -2451,6 +2369,7 @@ const classesData = [
   {
     id: 6,
     class: 6,
+      category: "Goods",
     title: "Class 6",
     heroTitle: "Protecting Your Metal and Metal Goods Brand",
 
@@ -2800,6 +2719,7 @@ const classesData = [
   {
     id: 7,
     class: 7,
+      category: "Goods",
     title: "Class 7",
     heroTitle: "Protecting Your Metal & Machinery Brand",
 
@@ -3157,6 +3077,7 @@ const classesData = [
   {
     id: 8,
     class: 8,
+      category: "Goods",
     title: "Class 8",
     heroTitle: "Protecting Your Hand Tools & Metal Implements Brand",
 
@@ -3544,6 +3465,7 @@ const classesData = [
   {
     id: 9,
     class: 9,
+      category: "Goods",
     title: "Class 9",
     heroTitle: "Protecting Scientific,Electronic & Technological Goods",
     img1: understadingclass09,
@@ -3952,6 +3874,7 @@ const classesData = [
   {
     id: 10,
     class: 10,
+      category: "Goods",
     title: "Class 10",
     heroTitle: "Protecting Your Medical & Surgical Devices Brand",
     img1: understadingclass10,
@@ -4361,6 +4284,7 @@ const classesData = [
   {
     id: 11,
     class: 11,
+      category: "Goods",
     title: "Class 11",
     heroTitle: "Protecting Lighting, Heating, Cooling, Sanitary Brand",
 
@@ -4753,6 +4677,7 @@ const classesData = [
   {
     id: 12,
     class: 12,
+      category: "Goods",
     title: "Class 12",
     heroTitle: "Protecting Your Vehicles,Parts & Transport Equipment",
     img1: understadingclass12,
@@ -5064,6 +4989,7 @@ const classesData = [
   {
     id: 13,
     class: 13,
+      category: "Goods",
     title: "Class 13",
     heroTitle: "Securing Firearms, Ammunition,Explosive Devices",
     img1: understadingclass13,
@@ -5444,6 +5370,7 @@ const classesData = [
   {
     id: 14,
     class: 14,
+      category: "Goods",
     title: "Class 14",
     heroTitle: "Protecting Jewelry, Precious Metals, Gems,Timepieces",
     img1: understadingclass14,
@@ -5810,6 +5737,7 @@ const classesData = [
   {
     id: 15,
     class: 15,
+      category: "Goods",
     title: "Class 15",
     heroTitle: "Registering Musical Instruments,Their Accessories",
     img1: understadingclass15,
@@ -6188,6 +6116,7 @@ const classesData = [
   {
     id: 16,
     class: 16,
+      category: "Goods",
     title: "Class 16",
     heroTitle: "Protecting Paper, Printed Matter, and Office Supplies",
     img1: understadingclass16,
@@ -6559,6 +6488,7 @@ const classesData = [
   {
     id: 17,
     class: 17,
+      category: "Goods",
     title: "Class 17",
     heroTitle: "Protecting Rubber, Plastics & Sealing Products Brand",
     img1: understadingclass17,
@@ -6911,6 +6841,7 @@ const classesData = [
   {
     id: 18,
     class: 18,
+      category: "Goods",
     title: "Class 18",
     heroTitle: "Protecting Leather, Bags, Luggage, Animal Skin Goods",
     img1: understadingclass18,
@@ -7246,6 +7177,7 @@ const classesData = [
   {
     id: 19,
     class: 19,
+      category: "Goods",
     title: "Class 19",
     heroTitle: "Protecting Non-Metallic Building Materials, Stone",
     img1: understadingclass19,
@@ -7593,6 +7525,7 @@ const classesData = [
   {
     id: 20,
     class: 20,
+      category: "Goods",
     title: "Class 20",
     heroTitle: "Protecting Furniture, Mirrors & Non-Metallic Articles",
 
@@ -7885,6 +7818,7 @@ const classesData = [
   {
     id: 21,
     class: 21,
+      category: "Goods",
     title: "Class 21",
     heroTitle: "Protecting Household Utensils, Kitchenware,Glassware",
     img1: understadingclass21,
@@ -8182,6 +8116,7 @@ const classesData = [
   {
     id: 22,
     class: 22,
+      category: "Goods",
     title: "Class 22",
     heroTitle: "Protecting Ropes, Tents, Awnings,Textile Raw Materials",
     img1: understadingclass22,
@@ -8453,6 +8388,7 @@ const classesData = [
   {
     id: 23,
     class: 23,
+      category: "Goods",
     title: "Class 23",
     heroTitle: "Protecting Threads & Yarns for Textile Use",
     img1: understadingclass23,
@@ -8723,6 +8659,7 @@ const classesData = [
   {
     id: 24,
     class: 24,
+      category: "Goods", 
     title: "Class 24",
     heroTitle: "Protecting Textiles, Fabrics, and Household Linens",
     img1: understadingclass24,
@@ -8983,6 +8920,7 @@ const classesData = [
   {
     id: 25,
     class: 25,
+      category: "Goods",
     title: "Class 25",
     heroTitle: "Protecting Clothing, Footwear, and Headgear",
     img1: understadingclass25,
@@ -9282,6 +9220,7 @@ const classesData = [
   {
     id: 26,
     class: 26,
+      category: "Goods",
     title: "Class 26",
     heroTitle: "Protecting Lace, Embroidery, Ribbons, Buttons, Hair",
     img1: understadingclass26,
@@ -9553,6 +9492,7 @@ const classesData = [
   {
     id: 27,
     class: 27,
+      category: "Goods",
     title: "Class 27",
     heroTitle: "Protecting Floor, Carpets, Mats & Non-Metallic",
     img1: understadingclass27,
@@ -9822,6 +9762,7 @@ const classesData = [
   {
     id: 28,
     class: 28,
+      category: "Goods",
     title: "Class 28",
     heroTitle: "Protecting Toys, Games, Sports & Fitness Goods",
     img1: understadingclass28,
@@ -10053,6 +9994,7 @@ const classesData = [
   {
     id: 29,
     class: 29,
+      category: "Goods",
     title: "Class 29",
     heroTitle: "Protecting Meat, Fish, Poultry, Dairy, Preserved Food",
     img1: understadingclass29,
@@ -10277,6 +10219,7 @@ const classesData = [
   {
     id: 30,
     class: 30,
+      category: "Goods",
     title: "Class 30",
     heroTitle: "Protecting Coffee, Tea, Cocoa, Sugar, Rice",
     img1: understadingclass30,
@@ -10548,6 +10491,7 @@ const classesData = [
   {
     id: 31,
     class: 31,
+      category: "Goods",
     title: "Class 31",
     heroTitle: "Protecting Agri, Horticultural & Forestry Goods",
     img1: understadingclass31,
@@ -10836,6 +10780,7 @@ const classesData = [
   {
     id: 32,
     class: 32,
+      category: "Goods",
     title: "Class 32",
     heroTitle: "Protecting Non-Alcoholic, Mineral & Fruit Beverages",
     img1: understadingclass32,
@@ -11060,6 +11005,7 @@ const classesData = [
   {
     id: 33,
     class: 33,
+      category: "Goods",
     title: "Class 33",
     heroTitle: "Protecting Alcoholic Beverages (Except Beers)",
     img1: understadingclass33,
@@ -11268,6 +11214,7 @@ const classesData = [
   {
     id: 34,
     class: 34,
+      category: "Goods",
     title: "Class 34",
     heroTitle: "Protecting Tobacco, Smokers’ Articles, and Matches",
     img1: understadingclass34,
@@ -11460,6 +11407,7 @@ const classesData = [
   {
     id: 35,
     class: 35,
+      category: "Services",
     title: "Class 35",
     heroTitle: "Protecting Retail, Wholesale & Business Services",
     img1: understadingclass35,
@@ -11634,6 +11582,7 @@ const classesData = [
   {
     id: 36,
     class: 36,
+      category: "Services",
     title: "Class 36",
     heroTitle: "Protecting Financial, Insurance & Real Estate Services",
     img1: understadingclass36,
@@ -11825,6 +11774,7 @@ const classesData = [
   {
     id: 37,
     class: 37,
+      category: "Services",
     title: "Class 37",
     heroTitle: "Protecting Construction, Repair, Installation Services",
     img1: understadingclass37,
@@ -12019,6 +11969,7 @@ const classesData = [
   {
     id: 38,
     class: 38,
+      category: "Services",
     title: "Class 38",
     heroTitle: "Protecting Telecom, Internet & Data Services",
     img1: understadingclass38,
@@ -12204,6 +12155,7 @@ const classesData = [
   {
     id: 39,
     class: 39,
+      category: "Services",
     title: "Class 39",
     heroTitle: "Protecting Transport, Packaging, Storage Services",
     img1: understadingclass39,
@@ -12398,6 +12350,7 @@ const classesData = [
   {
     id: 40,
     class: 40,
+      category: "Services",
     title: "Class 40",
     heroTitle: "Protecting Material Treatment, Manufacturing",
     img1: understadingclass40,
@@ -12580,6 +12533,7 @@ const classesData = [
   {
     id: 41,
     class: 41,
+      category: "Services",
     title: "Class 41",
     heroTitle: "Protecting Education,Training,Entertainment Services",
     img1: understadingclass41,
@@ -12758,6 +12712,7 @@ const classesData = [
   {
     id: 42,
     class: 42,
+      category: "Services",
     title: "Class 42",
     heroTitle: "Protecting Scientific, Technological, Software & IT",
     img1: understadingclass42,
@@ -12917,6 +12872,7 @@ const classesData = [
   {
     id: 43,
     class: 43,
+      category: "Services",
     title: "Class 43",
     heroTitle: "Protecting Restaurants, Cafés, Hotels & Lodging",
     img1: understadingclass43,
@@ -13106,6 +13062,7 @@ const classesData = [
   {
     id: 44,
     class: 44,
+      category: "Services",
     title: "Class 44",
     heroTitle: "Protecting Medical, Veterinary, Agricultural Services",
     img1: understadingclass44,
@@ -13281,6 +13238,7 @@ const classesData = [
   {
     id: 45,
     class: 45,
+      category: "Services",
     title: "Class 45",
     heroTitle: "Protecting Legal, Security, and Personal Services",
     img1: understadingclass45,

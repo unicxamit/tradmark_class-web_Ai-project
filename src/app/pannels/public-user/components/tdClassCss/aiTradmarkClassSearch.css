@@ -11,14 +11,15 @@
             .ai-page-container {
                 padding: 2rem;
             }
+            
         }
         .ai-card {
-            max-width: 42rem; /* max-w-xl equivalent */
+            /* max-width: 42rem;  */
             width: 100%; 
-            margin: 2.5rem auto; /* my-10 equivalent */
+            margin: 2.5rem auto; 
             text-align: center; 
             padding: 2rem; 
-            background-color: #275eac; /* bg-gray-800 equivalent */
+            background-color: #aacbf8; 
             border-radius: 0.75rem; 
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); 
         }

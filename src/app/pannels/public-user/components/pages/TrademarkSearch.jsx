@@ -101,41 +101,131 @@ const TimelineStep = ({ icon, title, time }) => (
 
 const TrademarkSearch = () => {
  const [classSearch, setClassSearch] = useState('');
-  const [filteredClasses, setFilteredClasses] = useState(classesData);
+  // const [filteredClasses, setFilteredClasses] = useState(classesData);
     const navigate = useNavigate();
-  const handleClassSearch = (e) => {
-    const value = e.target.value.toLowerCase();
-    setClassSearch(value);
-    const results = classesData.filter(c =>
-      c.title.toLowerCase().includes(value) ||
-      c.desc.toLowerCase().includes(value) ||
-      String(c.class).includes(value)
-    );
-    setFilteredClasses(results);
+  // const handleClassSearch = (e) => {
+  //   const value = e.target.value.toLowerCase();
+  //   setClassSearch(value);
+  //   const results = classesData.filter(c =>
+  //     c.title.toLowerCase().includes(value) ||
+  //     c.desc.toLowerCase().includes(value) ||
+  //     String(c.class).includes(value)
+  //   );
+  //   setFilteredClasses(results);
+  // };
+
+
+    const stars = Array.from({ length: 150 }).map((_, i) => {
+    const top = Math.random() * 100;
+    const left = Math.random() * 100;
+    const right=Math.random()*100;
+    const delay = (Math.random() * 3).toFixed(1);
+
+    // Random color selection
+    const colors = ["#ffcc00", "#66ccff", "#ff66cc", "#aaff66", "#ff9966"];
+    const color = colors[Math.floor(Math.random() * colors.length)];
+
+    return {
+      id: i,
+      style: {
+        top: `${top}%`,
+        left: `${left}%`,
+        right:`${right}`,
+        background: color,
+        animationDelay: `${delay}s`,
+      },
+    };
+  });
+
+    const [searchTerm, setSearchTerm] = useState("");
+
+  const filteredClasses = classesData.filter((cls) =>
+    cls.title.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
+  const goodsClasses = filteredClasses.filter((cls) => cls.category === "Goods");
+  const servicesClasses = filteredClasses.filter((cls) => cls.category === "Services");
+
+  const renderCards = (dataList) => {
+    return dataList.map((cls, index) => {
+      const colorClasses = ["city"];
+      const colorClass = colorClasses[index % colorClasses.length];
+
+      return (
+        <div className="card" key={cls.id}>
+          <div className="flip-card">
+            <div className="flip-card__container">
+              <div className="card-front">
+                <div className={`card-front__tp card-front__tp--${colorClass}`}>
+                  <div className="TradmarkClassIcons">
+                    <img src={cls.icon1} alt={cls.title} className="tdIcons" />
+                  </div>
+                  <h2 className="card-front__heading">{cls.title}</h2>
+                  {/* <p className="card-front__category">{cls.category}</p> */}
+                </div>
+                <div className="card-front__bt">
+                  <p className={`card-front__text-view card-front__text-view--${colorClass}`}>
+                    View me
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="inside-page">
+            <div className="inside-page__container">
+              <h6 className={`inside-page__heading inside-page__heading--${colorClass}`}>
+                Explore {cls.title}
+              </h6>
+              <p className="inside-page__text">Learn more about {cls.title}.</p>
+              <Link to={`${publicUser?.tdclasses?.TdClass01}/${cls.id}`} className={`inside-page__btn inside-page__btn--${colorClass}`}>
+                View deals
+              </Link>
+            </div>
+          </div>
+        </div>
+      );
+    });
   };
   return (
  
    <section className="main-container">
         <div className="hero-sections">
+    
         <div className="area">
+                    <ul className="stars">
+        {stars.map((star) => (
+          <span key={star.id} style={star.style}></span>
+        ))}
+      </ul>
             <ul className="circles">
         {/* Render 15 list items for the particles */}
         {Array.from({ length: 15 }).map((_, i) => (
           <li key={i}></li>
         ))}
       </ul>
+
+       <div className="wave-border">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <path
+            fill="#0a0f28"
+            fillOpacity="1"
+            d="M0,64L48,69.3C96,75,192,85,288,101.3C384,117,480,139,576,138.7C672,139,768,117,864,96C960,75,1056,53,1152,58.7C1248,64,1344,96,1392,112L1440,128V160H0Z"
+          ></path>
+        </svg>
+      </div>
         </div>
 
        
         <div className="hero-content-wrapper  glass-card">
             <div className="hero-header">
-                <h1 className="h1-title">Welcome to <span style={{ color: '#00c6ff' }}>Unicx</span> — Empowering Businesses with AI Innovation.</h1>
+                <h1 className="h1-title">Welcome to <span style={{ color: '#1967D2' }}>Unicx</span> — Empowering Businesses with AI Innovation.</h1>
                 <p className="h1-paragraph">We've integrated powerful AI tools into every step of your journey—from brand registration to tax filing—eliminating complexity and accelerating your growth.
 
                 </p>
                 
                 <div className="cta-container">
-                    <a class="btn-primary" href="#" target="_blank">Explore Our AI Tools </a>
+                    <p class="button-primary" >Explore Our AI Tools </p>
                     <span className="small-text">No signup required — get started instantly</span>
                 </div>
             </div>
@@ -203,84 +293,49 @@ const TrademarkSearch = () => {
         <input
         type="text"
         placeholder="Search classes by keyword or number (e.g., 'clothing' or '25')"
-        value={classSearch}
-        onChange={handleClassSearch}
+        value={searchTerm}
+        onChange={(e)=>{setSearchTerm(e.target.value)}}
         className="trademark-input"
       />
       </div>
       
       
-            <section className="card-area ">
+            
       
 
+   
+      <div style={{marginBottom:"15rem"}}>  
+        
+<h1 class="section-title">Goods Classes</h1>
+
+        
+      
+        <div className="card-area">{renderCards(goodsClasses)}</div>
     
-              {filteredClasses.map((cls, index) => {
-                const colorClasses = ["city"];
-                const colorClass = colorClasses[index % colorClasses.length];
-                const description = "Chemicals used in industry.";
+      </div>
+    
 
-                return (
-                  <div className="card" key={cls.id}>
-                    <div className="flip-card">
-                      <div className="flip-card__container">
-                        <div className="card-front">
-                          <div
-                            className={`card-front__tp card-front__tp--${colorClass}`}
-                          >
-                            <div className="TradmarkClassIcons">
-                              <img
-                                src={cls?.icon1}
-                                alt="class01Icons"
-                                className="tdIcons"
-                              />
-                            </div>
-                            <h2 className="card-front__heading">{cls.title}</h2>
-                          </div>
-                          <div className="card-front__bt">
-                            <p
-                              className={`card-front__text-view card-front__text-view--${colorClass}`}
-                            >
-                              View me
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
+      <div > 
+        <h2 className="section-title">Services Classes</h2>
+    
+       
+        <div className="card-area">{renderCards(servicesClasses)}</div>
+    
+</div>
 
-                    <div className="inside-page">
-                      <div className="inside-page__container">
-                        <h6
-                          className={`inside-page__heading inside-page__heading--${colorClass}`}
-                        >
-                          Explore {cls.title}
-                        </h6>
-                        <p className="inside-page__text">{description}</p>
-                        <Link
-                          to={`${publicUser?.tdclasses?.TdClass01}/${cls.id}`}
-                          className={`inside-page__btn inside-page__btn--${colorClass}`}
-                        >
-                          View deals
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </section>
           </main>
         </div>
         <div id="timeline-app">
        <section id="timeline" className="timeline-section">
         <div className="container-content">
           <div className="header-group">
-            <div className="header-icon-div"> <TrendingUp className="header-icon" /></div>
-           
+            <div className="header-icon-div"> 
+              <TrendingUp className="header-icon" /></div>
             <h2 className="main-title">AI-Accelerated Timeline</h2>
           </div>
           <p className="description-text">
             Our AI streamlines the process, cutting down the traditional registration timeline by up to 40%.
           </p>
-          
           <div className="timeline-grid">
             <TimelineStep 
               icon={<Search />} 
